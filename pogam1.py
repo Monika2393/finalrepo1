@@ -23,6 +23,5 @@ for j in range(3):
     col_sum = 0
     for i in range(3):
         col_sum += matrix[i][j]
-    print(f"Sum of Column {j+1}: {col_sum}")
-    print(f"Sum of Column {j+1}: {col_sum}")
+
 
